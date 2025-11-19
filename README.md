@@ -1,12 +1,9 @@
-# Full Stack E-Commerce Project using MERN
-
-Live Link - [Bookztron](https://bookztron-dev-branch.netlify.app/)
 
 ## Available Scripts
 
 # Bookify — Full Stack E‑Commerce (MERN)
 
-Live demo: (if deployed) [Bookify](https://bookztron-dev-branch.netlify.app/)
+Live demo: (if deployed) 
 
 This repository contains a React frontend and a small Express/MongoDB server used for the API and an AdminJS admin panel. The project was originally named "Bookztron" and is now referred to as **Bookify** in this workspace.
 
